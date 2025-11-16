@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.canvas.Canvas?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane fx:id="mainContainer" prefHeight="600.0" prefWidth="800.0" style="-fx-background-color: #1a1a1a;" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.algoplay.controllers.games.tsp.ScoresPageController">
+    <top>
+        <VBox spacing="10" style="-fx-padding: 15; -fx-background-color: #222222;">
+            <HBox alignment="CENTER_LEFT" spacing="15">
+                <Label text="TSP Challenge Results" style="-fx-text-fill: #4ade80; -fx-font-size: 20px; -fx-font-family: Monospace; -fx-font-weight: bold;" />
+                <Label fx:id="sessionStatsLabel" text="Session Stats" style="-fx-text-fill: #a7f3d0; -fx-font-size: 14px; -fx-font-family: Monospace;" />
+                <Label fx:id="winnerLabel" text="Winner: " style="-fx-text-fill: #f87171; -fx-font-size: 14px; -fx-font-family: Monospace;" HBox.hgrow="ALWAYS" />
+                <Button fx:id="backButton" text="Back to Game" style="-fx-background-color: #4ade80; -fx-text-fill: #1a1a1a; -fx-font-weight: bold; -fx-padding: 5 15;"
+                        onMouseEntered="this.setStyle('-fx-background-color: #38b366; -fx-text-fill: #1a1a1a; -fx-font-weight: bold; -fx-padding: 5 15;');"
+                        onMouseExited="this.setStyle('-fx-background-color: #4ade80; -fx-text-fill: #1a1a1a; -fx-font-weight: bold; -fx-padding: 5 15;');" />
+            </HBox>
+        </VBox>
+    </top>
+    <center>
+        <ScrollPane fitToWidth="true" fitToHeight="true" style="-fx-background: #1a1a1a;">
+            <VBox spacing="15" style="-fx-padding: 15;">
+                <!-- Solution Visualizations -->
+                <VBox style="-fx-background-color: #222222; -fx-padding: 10; -fx-spacing: 5; -fx-border-color: #3a3a3a; -fx-border-width: 1;">
+                    <Label text="Solution Paths" style="-fx-text-fill: #4ade80; -fx-font-size: 16px; -fx-font-weight: bold; -fx-font-family: Monospace;" />
+                    <Canvas fx:id="solutionsCanvas" height="250.0" width="700.0" style="-fx-border-color: #4ade80; -fx-border-width: 1;" />
+                </VBox>
+
+                <!-- Score Comparison Chart -->
+                <VBox style="-fx-background-color: #222222; -fx-padding: 10; -fx-spacing: 5; -fx-border-color: #3a3a3a; -fx-border-width: 1;">
+                    <Label text="Score Comparison" style="-fx-text-fill: #4ade80; -fx-font-size: 16px; -fx-font-weight: bold; -fx-font-family: Monospace;" />
+                    <BarChart fx:id="scoreComparisonChart" legendSide="RIGHT" style="-fx-background-color: #1a1a1a;">
+                        <xAxis>
+                            <CategoryAxis fx:id="xAxis" label="Solver" tickLabelFill="#e0e0e0" />
+                        </xAxis>
+                        <yAxis>
+                            <NumberAxis fx:id="yAxis" label="Score" tickLabelFill="#e0e0e0" />
+                        </yAxis>
+                    </BarChart>
+                </VBox>
+
+                <!-- Detailed Scores Table -->
+                <VBox style="-fx-background-color: #222222; -fx-padding: 10; -fx-spacing: 5; -fx-border-color: #3a3a3a; -fx-border-width: 1;">
+                    <Label text="Detailed Scores" style="-fx-text-fill: #4ade80; -fx-font-size: 16px; -fx-font-weight: bold; -fx-font-family: Monospace;" />
+                    <TableView fx:id="scoresTable" prefHeight="200.0" style="-fx-background-color: #1a1a1a; -fx-text-fill: #e0e0e0;">
+                        <columns>
+                            <TableColumn fx:id="solverColumn" prefWidth="100.0" text="Solver" style="-fx-text-fill: #e0e0e0;" />
+                            <TableColumn fx:id="totalScoreColumn" prefWidth="80.0" text="Total Score" style="-fx-text-fill: #e0e0e0;" />
+                            <TableColumn fx:id="pathScoreColumn" prefWidth="80.0" text="Path Score" style="-fx-text-fill: #e0e0e0;" />
+                            <TableColumn fx:id="timeScoreColumn" prefWidth="80.0" text="Time Score" style="-fx-text-fill: #e0e0e0;" />
+                            <TableColumn fx:id="qualityScoreColumn" prefWidth="80.0" text="Quality Score" style="-fx-text-fill: #e0e0e0;" />
+                            <TableColumn fx:id="pathLengthColumn" prefWidth="80.0" text="Path Length" style="-fx-text-fill: #e0e0e0;" />
+                            <TableColumn fx:id="computationTimeColumn" prefWidth="80.0" text="Time (ms)" style="-fx-text-fill: #e0e0e0;" />
+                        </columns>
+                    </TableView>
+                </VBox>
+            </VBox>
+        </ScrollPane>
+    </center>
+</BorderPane>

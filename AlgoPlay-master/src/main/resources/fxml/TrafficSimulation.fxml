@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.canvas.Canvas?>
+<?import javafx.scene.text.Text?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="org.example.algoplay.controllers.games.traffic.TrafficSimulationController"
+            styleClass="traffic-root"
+            prefHeight="700.0" prefWidth="1000.0">
+
+    <top>
+        <VBox spacing="10" styleClass="header-panel">
+            <padding>
+                <Insets top="15" right="20" bottom="10" left="20"/>
+            </padding>
+            <Label text="Traffic Flow Simulation" styleClass="game-title"/>
+            <Text text="Simulate maximum traffic flow using Edmonds-Karp and Push-Relabel algorithms"
+                  style="-fx-fill: #c0c0c0; -fx-font-size: 14px;"/>
+        </VBox>
+    </top>
+
+    <center>
+        <VBox spacing="20" alignment="CENTER">
+            <padding>
+                <Insets top="20" right="20" bottom="20" left="20"/>
+            </padding>
+
+            <Canvas fx:id="trafficCanvas" width="800" height="500"
+                    style="-fx-background-color: #1e2a38; -fx-border-color: #00bcf2; -fx-border-width: 2;"/>
+
+            <HBox spacing="20" alignment="CENTER">
+                <Label text="Select Algorithm:" style="-fx-text-fill: white; -fx-font-size: 14px;"/>
+                <ComboBox fx:id="algorithmSelector" prefWidth="150"/>
+                <Button fx:id="simulateButton" text="Run Simulation" styleClass="action-button"/>
+                <Button fx:id="resetButton" text="Reset" styleClass="secondary-button"/>
+            </HBox>
+        </VBox>
+    </center>
+
+    <bottom>
+        <HBox spacing="30" alignment="CENTER" styleClass="status-panel">
+            <padding>
+                <Insets top="15" right="20" bottom="15" left="20"/>
+            </padding>
+            <Label fx:id="flowLabel" text="Max Flow: -" styleClass="status-label"/>
+            <Label fx:id="timeLabel" text="Time: -" styleClass="status-label"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Button text="Back to Menu" styleClass="back-button"
+                    onAction="#handleBackToMenu"/>
+        </HBox>
+    </bottom>
+</BorderPane>

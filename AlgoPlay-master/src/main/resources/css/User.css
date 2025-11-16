@@ -1,0 +1,122 @@
+/* User Panel Styles */
+.user-root {
+    -fx-background-color: #0b1a38; /* Dark navy background */
+}
+
+.user-panel {
+    -fx-background-color: #142850; /* Slightly lighter navy */
+    -fx-background-radius: 10px;
+    -fx-padding: 30px;
+    -fx-max-width: 400px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0, 0, 5);
+}
+
+.panel-title {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #a3c4f3; /* Light blue */
+    -fx-padding: 0 0 15px 0;
+}
+
+.user-field {
+    -fx-background-color: #1f2d4d; /* Darker blue input */
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-padding: 10px;
+    -fx-background-radius: 5px;
+    -fx-border-color: #a3c4f3; /* Light blue border */
+    -fx-border-radius: 5px;
+    -fx-border-width: 1px;
+    -fx-pref-width: 300px;
+}
+
+.action-button {
+    -fx-background-color: #1f77b4; /* Medium blue */
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 10px 20px;
+    -fx-background-radius: 5px;
+    -fx-cursor: hand;
+    -fx-min-width: 100px;
+}
+
+.action-button:hover {
+    -fx-background-color: #559ed6; /* Lighter blue on hover */
+}
+
+.switch-button {
+    -fx-background-color: transparent;
+    -fx-border-color: #a3c4f3;
+    -fx-text-fill: #a3c4f3;
+    -fx-border-radius: 5px;
+    -fx-padding: 10px 15px;
+    -fx-cursor: hand;
+    -fx-min-width: 120px;
+}
+
+.switch-button:hover {
+    -fx-background-color: rgba(163, 196, 243, 0.2);
+}
+
+.back-button {
+    -fx-background-color: #1f2d4d;
+    -fx-text-fill: white;
+    -fx-padding: 8px 15px;
+    -fx-background-radius: 5px;
+    -fx-cursor: hand;
+}
+
+.back-button:hover {
+    -fx-background-color: #2a3a6b;
+}
+
+.message-label {
+    -fx-text-fill: #ff5252; /* Keep red for error messages */
+    -fx-font-size: 13px;
+    -fx-min-height: 20px;
+}
+
+/* Profile Styles */
+.profile-picture-large {
+    -fx-background-color: #1f77b4; /* Blue circle */
+    -fx-background-radius: 50%;
+    -fx-min-width: 100px;
+    -fx-min-height: 100px;
+    -fx-max-width: 100px;
+    -fx-max-height: 100px;
+    -fx-alignment: center;
+}
+
+.profile-initials {
+    -fx-font-size: 40px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white; /* White for contrast */
+}
+
+.profile-username {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+}
+
+.stats-container {
+    -fx-background-color: #1f2d4d;
+    -fx-padding: 15px;
+    -fx-background-radius: 8px;
+    -fx-min-width: 350px;
+}
+
+.section-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #a3c4f3;
+}
+
+.stats-grid {
+    -fx-padding: 10px;
+}
+
+.stats-grid Label {
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+}

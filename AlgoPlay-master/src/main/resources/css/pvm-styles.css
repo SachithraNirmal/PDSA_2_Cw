@@ -1,0 +1,370 @@
+/* TSP Challenge Application CSS - Dark Navy / Light Blue Theme */
+
+/* Root and global styles */
+.root {
+    -fx-background-color: #0b1a38; /* Dark navy */
+    -fx-font-family: 'Arial', 'Helvetica', sans-serif;
+    -fx-text-fill: #ffffff;
+}
+
+/* Main container styling */
+.canvas-container {
+    -fx-background-color: #142850; /* Slightly lighter navy */
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+    -fx-border-color: #1f2d4d;
+    -fx-border-width: 1px;
+}
+
+/* Side panel styling */
+.side-panel {
+    -fx-background-color: #0b1a38;
+}
+
+.side-panel-scroll {
+    -fx-background-color: #0b1a38;
+    -fx-background: #0b1a38;
+    -fx-border-width: 0 0 0 1px;
+    -fx-border-color: #142850;
+}
+
+.side-panel-scroll > .viewport {
+    -fx-background-color: #0b1a38;
+}
+
+/* Header styling */
+.header-container {
+    -fx-padding: 0 0 15px 0;
+}
+
+.title-label {
+    -fx-text-fill: #a3c4f3; /* Light blue */
+    -fx-font-weight: bold;
+}
+
+.subtitle-label {
+    -fx-text-fill: #c0d6f5; /* Lighter blue for subtitles */
+}
+
+/* Card container styling */
+.card-container {
+    -fx-background-color: #1f2d4d;
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+    -fx-border-color: #142850;
+    -fx-border-width: 1px;
+}
+
+/* Section headers */
+.section-header {
+    -fx-text-fill: #a3c4f3;
+    -fx-font-weight: bold;
+}
+
+.subsection-header {
+    -fx-text-fill: #c0d6f5;
+    -fx-font-weight: bold;
+}
+
+/* Instruction box styling */
+.instruction-box {
+    -fx-background-color: #203058;
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+    -fx-border-color: #2a3a6b;
+    -fx-border-width: 1px;
+}
+
+.instruction-label {
+    -fx-text-fill: #c0d6f5;
+}
+
+/* Status overlay styling */
+.status-overlay {
+    -fx-background-color: #a3c4f3;
+    -fx-text-fill: #0b1a38;
+    -fx-background-radius: 20px;
+    -fx-font-weight: bold;
+}
+
+/* Button styling */
+.action-button {
+    -fx-background-color: #1f2d4d;
+    -fx-text-fill: #ffffff;
+    -fx-background-radius: 6px;
+    -fx-border-radius: 6px;
+    -fx-border-color: #142850;
+    -fx-border-width: 1px;
+    -fx-cursor: hand;
+}
+
+.action-button:hover {
+    -fx-background-color: #142850;
+}
+
+.action-button:pressed {
+    -fx-background-color: #0f3443;
+}
+
+.primary-button {
+    -fx-background-color: #1f77b4;
+    -fx-text-fill: #ffffff;
+    -fx-background-radius: 6px;
+    -fx-border-radius: 6px;
+    -fx-border-width: 0;
+    -fx-cursor: hand;
+}
+
+.primary-button:hover {
+    -fx-background-color: #559ed6;
+}
+
+.primary-button:pressed {
+    -fx-background-color: #0f3b66;
+}
+
+.primary-button:disabled {
+    -fx-background-color: #2a3a6b;
+    -fx-opacity: 0.7;
+}
+
+.highlight-button {
+    -fx-background-color: linear-gradient(to bottom right, #1f77b4, #559ed6);
+    -fx-text-fill: #ffffff;
+    -fx-background-radius: 6px;
+    -fx-border-radius: 6px;
+    -fx-border-width: 0;
+    -fx-cursor: hand;
+    -fx-padding: 12px 20px;
+}
+
+.highlight-button:hover {
+    -fx-background-color: linear-gradient(to bottom right, #0f3b66, #1f77b4);
+}
+
+.highlight-button:pressed {
+    -fx-background-color: #0f3443;
+}
+
+.secondary-button {
+    -fx-background-color: #1f2d4d;
+    -fx-text-fill: #a3c4f3;
+    -fx-background-radius: 6px;
+    -fx-border-radius: 6px;
+    -fx-border-color: #559ed6;
+    -fx-border-width: 1px;
+    -fx-cursor: hand;
+}
+
+.secondary-button:hover {
+    -fx-background-color: #142850;
+}
+
+.secondary-button:pressed {
+    -fx-background-color: #0f3443;
+}
+
+.logout-button {
+    -fx-background-color: #1f2d4d;
+    -fx-text-fill: #ff5252;
+    -fx-background-radius: 6px;
+    -fx-border-radius: 6px;
+    -fx-border-color: #ff5252;
+    -fx-border-width: 1px;
+    -fx-cursor: hand;
+}
+
+.logout-button:hover {
+    -fx-background-color: #2a3a6b;
+}
+
+.logout-button:pressed {
+    -fx-background-color: #0f2a50;
+}
+
+.small-button {
+    -fx-background-color: #1f2d4d;
+    -fx-text-fill: #ffffff;
+    -fx-background-radius: 4px;
+    -fx-border-radius: 4px;
+    -fx-border-color: #142850;
+    -fx-border-width: 1px;
+    -fx-font-size: 12px;
+    -fx-padding: 2px 8px;
+    -fx-cursor: hand;
+}
+
+.small-button:hover {
+    -fx-background-color: #142850;
+}
+
+/* Toggle button styling */
+.toggle-button {
+    -fx-background-color: #1f2d4d;
+    -fx-text-fill: #ffffff;
+    -fx-background-radius: 4px;
+    -fx-border-radius: 4px;
+    -fx-border-color: #142850;
+    -fx-border-width: 1px;
+    -fx-cursor: hand;
+}
+
+.toggle-button:hover {
+    -fx-background-color: #142850;
+}
+
+.toggle-button:selected {
+    -fx-background-color: #203058;
+    -fx-text-fill: #a3c4f3;
+    -fx-border-color: #559ed6;
+}
+
+/* Slider styling */
+.custom-slider {
+    -fx-show-tick-marks: true;
+    -fx-show-tick-labels: true;
+}
+
+.custom-slider .track {
+    -fx-background-color: #142850;
+    -fx-background-radius: 4px;
+    -fx-pref-height: 8px;
+}
+
+.custom-slider .thumb {
+    -fx-background-color: #1f77b4;
+    -fx-background-radius: 50%;
+    -fx-pref-width: 16px;
+    -fx-pref-height: 16px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.4), 4, 0, 0, 1);
+}
+
+.custom-slider .thumb:hover {
+    -fx-background-color: #559ed6;
+}
+
+.custom-slider .axis {
+    -fx-tick-label-fill: #c0d6f5;
+}
+
+/* Progress bar and indicator styling */
+.modern-progress-bar {
+    -fx-accent: #1f77b4;
+    -fx-background-color: #142850;
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+}
+
+.modern-progress {
+    -fx-progress-color: #1f77b4;
+}
+
+.modern-progress:indeterminate {
+    -fx-progress-color: #1f77b4;
+}
+
+/* Results section styling */
+.results-grid {
+    -fx-background-color: #142850;
+    -fx-background-radius: 6px;
+    -fx-border-radius: 6px;
+    -fx-border-color: #1f2d4d;
+    -fx-border-width: 1px;
+}
+
+.results-header-cell {
+    -fx-padding: 8px;
+    -fx-border-width: 0 0 2px 0;
+    -fx-border-color: #1f2d4d;
+}
+
+.table-header {
+    -fx-text-fill: #c0d6f5;
+    -fx-font-weight: bold;
+}
+
+.results-cell {
+    -fx-padding: 8px;
+}
+
+.result-value {
+    -fx-text-fill: #ffffff;
+}
+
+.winner-label {
+    -fx-text-fill: #a3c4f3;
+    -fx-font-weight: bold;
+}
+
+/* Solver rows styling */
+.results-row-you { -fx-background-color: #14285015; }
+.results-row-ant { -fx-background-color: #0f344315; }
+.results-row-bee { -fx-background-color: #20305815; }
+.results-row-hybrid { -fx-background-color: #14285015; }
+
+.solver-you-label { -fx-text-fill: #559ed6; }
+.solver-ant-label { -fx-text-fill: #4682b4; }
+.solver-bee-label { -fx-text-fill: #a3c4f3; }
+.solver-hybrid-label { -fx-text-fill: #c0d6f5; }
+
+/* Paths styling */
+.paths-box, .path-details-container {
+    -fx-background-color: #142850;
+    -fx-background-radius: 6px;
+    -fx-border-radius: 6px;
+    -fx-border-color: #1f2d4d;
+    -fx-border-width: 1px;
+}
+
+.path-row-you { -fx-background-color: #203058; }
+.path-row-ant { -fx-background-color: #142850; }
+.path-row-bee { -fx-background-color: #0f3443; }
+.path-row-hybrid { -fx-background-color: #203058; }
+
+.path-you-label { -fx-text-fill: #559ed6; }
+.path-ant-label { -fx-text-fill: #4682b4; }
+.path-bee-label { -fx-text-fill: #a3c4f3; }
+.path-hybrid-label { -fx-text-fill: #c0d6f5; }
+
+/* Status bar styling */
+.status-bar {
+    -fx-background-color: #142850;
+    -fx-border-width: 1px 0 0 0;
+    -fx-border-color: #1f2d4d;
+}
+
+.status-text { -fx-text-fill: #c0d6f5; }
+.version-text { -fx-text-fill: #6b7280; -fx-font-style: italic; }
+
+/* Tooltips styling */
+.custom-tooltip {
+    -fx-background-color: #0b1a38;
+    -fx-text-fill: #ffffff;
+    -fx-background-radius: 4px;
+    -fx-font-size: 12px;
+    -fx-padding: 5px 8px;
+    -fx-border-color: #142850;
+    -fx-border-width: 1px;
+}
+
+/* Add glow effects for focused components */
+.button:focused, .toggle-button:focused, .slider:focused {
+    -fx-effect: dropshadow(gaussian, rgba(163, 196, 243, 0.4), 10, 0, 0, 0);
+}
+
+/* Scrollbar styling */
+.scroll-bar:vertical, .scroll-bar:horizontal { -fx-background-color: #142850; -fx-pref-width: 12px; }
+.scroll-bar .thumb { -fx-background-color: #1f77b4; -fx-background-radius: 6px; }
+.scroll-bar .thumb:hover { -fx-background-color: #559ed6; }
+.scroll-bar .increment-button, .scroll-bar .decrement-button { -fx-background-color: transparent; -fx-padding: 0 4px; }
+.scroll-bar .increment-arrow, .scroll-bar .decrement-arrow { -fx-background-color: #c0d6f5; -fx-shape: " "; -fx-padding: 0; }
+
+/* Labels */
+.label { -fx-text-fill: #ffffff; }
+
+/* Canvas highlights */
+Canvas { -fx-effect: dropshadow(gaussian, rgba(163, 196, 243, 0.2), 15, 0, 0, 0); }
+
+/* RDS and path highlights */
+.rds-icon { -fx-background-color: #a3c4f3; -fx-background-radius: 50%; }
+.path-rds-label, .solver-rds-label, .winner-label { -fx-text-fill: #a3c4f3; }

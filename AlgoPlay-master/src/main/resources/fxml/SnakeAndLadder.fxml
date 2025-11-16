@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.text.Text?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="org.example.algoplay.controllers.games.SnakeAndLadder.SnakeAndLadderController"
+            styleClass="snake-ladder-root"
+            prefHeight="800.0" prefWidth="1000.0">
+
+    <top>
+        <HBox alignment="CENTER" spacing="20" styleClass="game-header">
+            <padding>
+                <Insets top="15" right="20" bottom="15" left="20"/>
+            </padding>
+            <Button fx:id="backButton" text="← Back to Menu" styleClass="back-button"/>
+            <Label text="Snake and Ladder" styleClass="game-title"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <VBox alignment="CENTER_RIGHT" spacing="5">
+                <Label fx:id="playerLabel" text="Player: Guest" styleClass="player-info"/>
+                <Label fx:id="scoreLabel" text="Score: 0" styleClass="score-info"/>
+            </VBox>
+        </HBox>
+    </top>
+
+    <center>
+        <VBox alignment="CENTER" spacing="15" styleClass="game-center">
+            <padding>
+                <Insets top="20" right="20" bottom="20" left="20"/>
+            </padding>
+
+            <!-- Game Board -->
+            <StackPane fx:id="boardContainer" styleClass="board-container">
+                <GridPane fx:id="gameBoard" styleClass="game-board"/>
+            </StackPane>
+
+            <!-- Game Controls -->
+            <HBox alignment="CENTER" spacing="15" styleClass="controls-container">
+                <Button fx:id="rollDiceButton" text="Roll Dice" styleClass="roll-button"/>
+                <VBox alignment="CENTER" spacing="5">
+                    <Label text="Dice Roll:" styleClass="dice-label"/>
+                    <Label fx:id="diceResultLabel" text="-" styleClass="dice-result"/>
+                </VBox>
+                <Button fx:id="analyzeButton" text="Analyze Position" styleClass="analyze-button"/>
+                <Button fx:id="hintButton" text="Get Hint" styleClass="hint-button"/>
+                <Button fx:id="resetButton" text="Reset Game" styleClass="reset-button"/>
+            </HBox>
+
+            <!-- Game Status and Analysis -->
+            <VBox alignment="CENTER" spacing="5" styleClass="status-container">
+                <Label fx:id="statusLabel" text="Click 'Roll Dice' to start!" styleClass="status-text"/>
+                <Label fx:id="moveHistory" text="" styleClass="move-history"/>
+                <Label fx:id="analysisLabel" text="Click 'Analyze Position' to see optimal moves!"
+                       styleClass="analysis-text"/>
+            </VBox>
+        </VBox>
+    </center>
+
+    <bottom>
+        <HBox alignment="CENTER" spacing="10" styleClass="footer">
+            <padding>
+                <Insets top="10" right="20" bottom="10" left="20"/>
+            </padding>
+            <Label text="Snake and Ladder Game - Powered by BFS Algorithm" styleClass="footer-text"/>
+        </HBox>
+    </bottom>
+</BorderPane>

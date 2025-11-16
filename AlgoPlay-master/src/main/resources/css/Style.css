@@ -1,0 +1,190 @@
+/* GLOBAL THEME */
+.root {
+    -fx-background-color: linear-gradient(to bottom right, #0b1a38, #142850);
+    -fx-font-family: 'Arial', sans-serif;
+}
+
+/* HEADER */
+.header {
+    -fx-background-color: rgba(20, 40, 80, 0.35); /* Transparent navy glass */
+    -fx-border-color: rgba(163, 196, 243, 0.2);
+    -fx-border-width: 0 0 1 0;
+    -fx-padding: 12 20;
+    -fx-background-radius: 0 0 20 20;
+}
+
+.logo-text {
+    -fx-text-fill: #d3e6ff;
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+}
+
+/* LOGOUT BUTTON – PILL SHAPE */
+.logout-button {
+    -fx-background-color: rgba(255, 255, 255, 0.15);
+    -fx-text-fill: #a3c4f3;
+    -fx-border-color: #a3c4f3;
+    -fx-border-radius: 20px;
+    -fx-background-radius: 20px;
+    -fx-padding: 8 20;
+    -fx-cursor: hand;
+}
+
+.logout-button:hover {
+    -fx-background-color: rgba(163, 196, 243, 0.25);
+}
+
+/* PROFILE CIRCLE */
+.profile-icon {
+    -fx-background-color: rgba(255, 255, 255, 0.15);
+    -fx-background-radius: 50%;
+    -fx-min-width: 45px;
+    -fx-min-height: 45px;
+    -fx-alignment: center;
+}
+
+.profile-text {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 11px;
+}
+
+/* GAME SCROLL */
+.game-scroll {
+    -fx-background-color: transparent;
+}
+.game-scroll .viewport {
+    -fx-background-color: transparent;
+}
+
+/* GAME CARD (NEW DESIGN) */
+.game-tile {
+    -fx-background-color: rgba(31, 45, 77, 0.4); /* Glass navy */
+    -fx-background-radius: 18px;
+    -fx-border-radius: 18px;
+    -fx-border-color: rgba(255, 255, 255, 0.2);
+    -fx-border-width: 1px;
+
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.35), 15, 0, 0, 6);
+
+    -fx-min-width: 180px;
+    -fx-min-height: 260px;
+    -fx-max-width: 180px;
+    -fx-max-height: 260px;
+    -fx-cursor: hand;
+
+    /* smooth animation */
+    -fx-transition: 0.3s;
+}
+
+.game-tile:hover {
+    -fx-background-color: rgba(31, 45, 77, 0.65);
+    -fx-scale-x: 1.03;
+    -fx-scale-y: 1.03;
+    -fx-border-color: #a3c4f3;
+}
+
+/* GAME TITLE AREA */
+.game-title {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.game-subtitle {
+    -fx-text-fill: #c0c0c0;
+    -fx-font-size: 13px;
+}
+
+/* CENTERED BUTTON, ROUNDED */
+.play-button {
+    -fx-background-color: rgba(163, 196, 243, 0.2);
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 25px;
+    -fx-border-color: #a3c4f3;
+    -fx-border-radius: 25px;
+    -fx-padding: 10 22;
+    -fx-cursor: hand;
+}
+
+.play-button:hover {
+    -fx-background-color: rgba(163, 196, 243, 0.35);
+}
+
+/* OVERLAY – SOFT ROUNDED GLASS PANEL EFFECT */
+.game-info-overlay {
+    -fx-background-color: rgba(0, 0, 0, 0.55);
+    -fx-background-radius: 18px;
+    -fx-opacity: 0;
+    -fx-padding: 15;
+    -fx-transition: 0.3s;
+}
+
+.game-tile:hover .game-info-overlay {
+    -fx-opacity: 1;
+}
+
+/* Traffic Simulation Styles */
+.traffic-root {
+    -fx-background-color: #0f1c2e;
+}
+
+.header-panel {
+    -fx-background-color: #1b2a4d;
+    -fx-border-color: #00bcf2;
+    -fx-border-width: 0 0 2 0;
+}
+
+.game-title {
+    -fx-text-fill: #00bcf2;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.status-panel {
+    -fx-background-color: #1b2a4d;
+    -fx-border-color: #00bcf2;
+    -fx-border-width: 2 0 0 0;
+}
+
+.status-label {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.action-button {
+    -fx-background-color: #00bcf2;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5px;
+    -fx-padding: 8 16;
+}
+
+.action-button:hover {
+    -fx-background-color: #0099cc;
+}
+
+.secondary-button {
+    -fx-background-color: #2d4a8f;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5px;
+    -fx-padding: 8 16;
+}
+
+.back-button {
+    -fx-background-color: #6c757d;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5px;
+    -fx-padding: 8 16;
+}
+
+/* Game tile background for traffic simulation */
+.game-bg-trafficSimulation {
+    -fx-background-image: url('/images/traffic-bg.jpg');
+    -fx-background-size: cover;
+    -fx-background-position: center;
+}

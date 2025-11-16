@@ -1,0 +1,126 @@
+/* Tower of Hanoi Game Styles */
+
+/* General Game Styling */
+.header-container {
+    -fx-background-color: #0b1a38; /* Dark navy */
+    -fx-border-color: #142850; /* Slightly lighter navy */
+    -fx-border-width: 0 0 1 0;
+}
+
+.game-header {
+    -fx-text-fill: #a3c4f3; /* Light blue */
+    -fx-font-weight: bold;
+    -fx-font-size: 20;
+}
+
+.back-button {
+    -fx-background-color: #1f2d4d; /* Darker navy */
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+}
+
+.back-button:hover {
+    -fx-background-color: #2a3a6b; /* Hover effect */
+}
+
+.section-title {
+    -fx-text-fill: #a3c4f3; /* Light blue titles */
+    -fx-font-weight: bold;
+}
+
+.stat-value {
+    -fx-text-fill: #ffffff; /* White stats for contrast */
+    -fx-font-weight: bold;
+}
+
+/* Algorithm Buttons */
+.algo-button {
+    -fx-background-color: #1f77b4; /* Medium blue */
+    -fx-text-fill: white;
+    -fx-padding: 5 15;
+    -fx-cursor: hand;
+}
+
+.algo-button:hover {
+    -fx-background-color: #559ed6; /* Lighter blue on hover */
+}
+
+.algo-button:pressed {
+    -fx-background-color: #0f3b66; /* Dark blue when pressed */
+}
+
+/* Moves Text Area */
+.moves-area {
+    -fx-control-inner-background: #142850; /* Navy background */
+    -fx-text-fill: #ffffff;
+    -fx-font-family: monospace;
+}
+
+/* Tower of Hanoi Visualization */
+.visualization-container {
+    -fx-background-color: #0b1a38; /* Dark navy container */
+    -fx-border-color: #142850;
+    -fx-border-width: 1;
+    -fx-border-radius: 3;
+    -fx-padding: 10;
+    -fx-alignment: center;
+    -fx-spacing: 30;
+}
+
+.peg-container {
+    -fx-min-width: 120;
+    -fx-min-height: 150;
+    -fx-pref-width: 120;
+    -fx-alignment: bottom-center;
+    -fx-padding: 10;
+}
+
+.peg-base {
+    -fx-background-color: #a3c4f3; /* Light blue pegs */
+    -fx-min-width: 10;
+    -fx-min-height: 120;
+    -fx-max-width: 10;
+}
+
+.peg-label {
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-font-size: 14;
+    -fx-translate-y: 130;
+}
+
+/* Disk styling */
+.disk {
+    -fx-arc-height: 5;
+    -fx-arc-width: 5;
+    -fx-min-height: 8;
+    -fx-max-height: 8;
+}
+
+/* Disk colors updated to shades of blue & light contrast */
+.disk-1 { -fx-background-color: #1f77b4; -fx-min-width: 25; -fx-max-width: 25; }
+.disk-2 { -fx-background-color: #559ed6; -fx-min-width: 35; -fx-max-width: 35; }
+.disk-3 { -fx-background-color: #a3c4f3; -fx-min-width: 45; -fx-max-width: 45; }
+.disk-4 { -fx-background-color: #0f3443; -fx-min-width: 55; -fx-max-width: 55; }
+.disk-5 { -fx-background-color: #2a3a6b; -fx-min-width: 65; -fx-max-width: 65; }
+.disk-6 { -fx-background-color: #4682b4; -fx-min-width: 75; -fx-max-width: 75; }
+.disk-7 { -fx-background-color: #5d9fe3; -fx-min-width: 85; -fx-max-width: 85; }
+.disk-8 { -fx-background-color: #8ab6f2; -fx-min-width: 95; -fx-max-width: 95; }
+.disk-9 { -fx-background-color: #b0cfff; -fx-min-width: 105; -fx-max-width: 105; }
+.disk-10 { -fx-background-color: #d0e6ff; -fx-min-width: 115; -fx-max-width: 115; }
+
+/* Animation styling */
+.disk-moving {
+    -fx-effect: dropshadow(gaussian, rgba(255,255,255,0.5), 10, 0.5, 0, 0);
+}
+
+/* Data Buttons */
+.data-button {
+    -fx-background-color: #1f77b4;
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+}
+
+.data-button:hover {
+    -fx-background-color: #559ed6;
+}
